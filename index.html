@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>ROSES — The Art of Scent</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Montserrat:wght@400;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="top">
+        Complimentary worldwide delivery over $250 · 30-day returns
+    </div>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <a class="logo" href="#home">ROSES</a>
+
+            <div class="links">
+                <a href="#shop">Shop All</a>
+                <a href="#story">Our Story</a>
+                <a href="#finder">Fragrance Finder</a>
+                <a href="#care">Client Care</a>
+                <a href="#feedback">Feedback</a>
+                <a href="#faq">FAQ</a>
+            </div>
+
+            <div class="icons">
+                <button id="accbtn">Account</button>
+
+                <button id="cartbtn">
+                    Cart (<span id="cnt">0</span>)
+                </button>
+
+                <button class="burger">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <div class="hero" id="home">
+
+            <div class="flacon">
+                <i class="glass">
+                    <i class="cap"></i>
+                    <i class="liq"></i>
+                </i>
+
+            </div>
+
+            <div style="position:relative;z-index:2">
+                <span class="eyebrow">
+                    Maison de parfum · Grasse, France
+                </span>
+
+                <h1>ROSES</h1>
+
+                <span class="eyebrow">The art of scent</span>
+
+                <p>Discover a fragrance that defines you.</p>
+
+                <a class="btn" href="#shop">
+                    Explore collection
+                </a>
+
+                <a class="btn ghost" href="#finder">
+                    Discover your scent
+                </a>
+            </div>
+        </div>
+
+        <!-- Shop Section -->
+        <section id="shop" class="reveal">
+            <div class="wrap">
+
+                <span class="eyebrow">The collection</span>
+
+                <h2>Built around a single obsession.</h2>
+
+                <p>
+                    Filled to order in Grasse, matured for eight weeks,
+                    bottled in hand-polished flacon glass.
+                </p>
+
+                <br>
+
+                <div class="bar">
+                    <input
+                        id="q"
+                        placeholder="Search name or note..."
+                    >
+
+                    <select id="fam">
+                        <option value="">All families</option>
+                    </select>
+
+                    <select id="sort">
+                        <option value="">Sort: featured</option>
+                        <option value="lo">Price: low to high</option>
+                        <option value="hi">Price: high to low</option>
+                    </select>
+                </div>
+
+                <div class="grid" id="list"></div>
+
+            </div>
+        </section>
+
+        <!-- Fragrance Families -->
+        <section class="light reveal">
+            <div class="wrap" style="text-align:center">
+
+                <span class="eyebrow">Olfactory families</span>
+
+                <h2>Where would you like to be transported?</h2>
+
+                <p style="margin:10px 0 30px">
+                    Six territories of scent. Choose the one that sounds like you.
+                </p>
+
+                <div class="grid" style="text-align:left">
+
+                    <a class="fam" data-f="Woody">
+                        <h3>Woody</h3>
+                        <p>Vetiver, cedar and smoked guaiac.</p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                    <a class="fam" data-f="Oud & Amber">
+                        <h3>Oud &amp; Amber</h3>
+                        <p>
+                            Resinous Laotian oud wrapped in amber,
+                            saffron and rose.
+                        </p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                    <a class="fam" data-f="Floral">
+                        <h3>Floral</h3>
+                        <p>
+                            Damask rose, peony and orris butter
+                            in full bloom.
+                        </p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                    <a class="fam" data-f="Gourmand">
+                        <h3>Gourmand</h3>
+                        <p>Vanilla, tonka and honeyed benzoin.</p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                    <a class="fam" data-f="Fresh">
+                        <h3>Fresh</h3>
+                        <p>Sea salt, bergamot and driftwood.</p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                    <a class="fam" data-f="Musk">
+                        <h3>Musk</h3>
+                        <p>Skin musks, jasmine and moss.</p>
+                        <small>DISCOVER —</small>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section id="story" class="reveal">
+            <div class="wrap two">
+
+                <div class="bottle photo" 
+                style="background-image:url('Images/out-royale.avif');height:420px">
+                </div>
+
+                <div>
+                    <span class="eyebrow">The Maison</span>
+
+                    <h2>
+                        Founded in Grasse, guided by one perfumer
+                        and one obsession.
+                    </h2>
+
+                    <p style="margin:20px 0">
+                        ROSES began in 1994 in a narrow atelier above
+                        the flower markets of Grasse. Every flacon is
+                        still filled by hand, in batches of three
+                        hundred, and matured for eight weeks before
+                        it is released.
+                    </p>
+
+                    <p>
+                        <i>
+                            "A perfume should feel like a memory
+                            you have not lived yet."
+                        </i>
+                    </p>
+
+                    <br>
+
+                    <h3 class="gold">
+                        <span class="cnt" data-n="30">0</span>
+                        years ·
+
+                        <span class="cnt" data-n="34">0</span>
+                        % extrait ·
+
+                        <span class="cnt" data-n="300">0</span>
+                        per batch
+                    </h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Fragrance Finder -->
+        <section id="finder" class="light reveal">
+            <div class="wrap two">
+
+                <div>
+                    <span class="eyebrow">
+                        Not sure where to begin?
+                    </span>
+
+                    <h2>The Fragrance Finder</h2>
+
+                    <p style="margin-top:12px">
+                        Tell us your scent family and intensity
+                        and we match you against the collection.
+                    </p>
+                </div>
+
+                <div style="display:grid;gap:12px">
+
+                    <select id="ff">
+                        <option>Woody</option>
+                        <option>Oud &amp; Amber</option>
+                        <option>Floral</option>
+                        <option>Gourmand</option>
+                        <option>Fresh</option>
+                        <option>Musk</option>
+                    </select>
+
+                    <select id="fi">
+                        <option>Light</option>
+                        <option>Soft</option>
+                        <option>Moderate</option>
+                        <option>Intense</option>
+                    </select>
+
+                    <button class="btn" id="finder-go">
+                        Begin the consultation
+                    </button>
+
+                    <div id="fres" style="color:#222"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Testimonials -->
+        <section class="reveal">
+            <div class="wrap">
+
+                <span class="eyebrow">In their words</span>
+
+                <h2>Worn by people who notice.</h2>
+
+                <br>
+
+                <div class="grid">
+
+                    <div class="quote">
+                        <div class="stars">★★★★★</div>
+
+                        <h3>Beautiful after dark</h3>
+
+                        <p>Tuberose done with restraint.</p>
+
+                        <small class="gold">
+                            ZOE M. · MIDNIGHT BLOOM
+                        </small>
+                    </div>
+
+                    <div class="quote">
+                        <div class="stars">★★★★☆</div>
+
+                        <h3>Fresh and honest</h3>
+
+                        <p>Light and mineral rather than sweet.</p>
+
+                        <small class="gold">
+                            TOM W. · OCEAN MIST
+                        </small>
+                    </div>
+
+                    <div class="quote">
+                        <div class="stars">★★★★★</div>
+
+                        <h3>My summer default</h3>
+
+                        <p>Salt, cold air and clean skin.</p>
+
+                        <small class="gold">
+                            HANNAH B. · OCEAN MIST
+                        </small>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Feedback -->
+        <section id="feedback" class="reveal light">
+            <div class="wrap two">
+
+                <div>
+                    <span class="eyebrow">Share your experience</span>
+                    <h2>Tell us how ROSES feels.</h2>
+                    <p style="margin-top:12px">
+                        Your feedback helps us improve the collection,
+                        service and atelier experience.
+                    </p>
+                </div>
+
+                <form id="feedback-form" novalidate>
+                    <input id="feedback-name" placeholder="Full name" required>
+                    <input id="feedback-email" type="email" placeholder="Email" required>
+
+                    <select id="feedback-rating" required>
+                        <option value="">Choose a rating</option>
+                        <option value="5">★★★★★ — Excellent</option>
+                        <option value="4">★★★★☆ — Very good</option>
+                        <option value="3">★★★☆☆ — Good</option>
+                        <option value="2">★★☆☆☆ — Fair</option>
+                        <option value="1">★☆☆☆☆ — Poor</option>
+                    </select>
+
+                    <textarea
+                        id="feedback-message"
+                        rows="5"
+                        placeholder="Your feedback"
+                        required
+                    ></textarea>
+
+                    <div class="err" id="feedback-error"></div>
+                    <button class="btn" type="submit">Submit feedback</button>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Client Care -->
+        <section id="care" class="reveal">
+            <div class="wrap">
+
+                <span class="eyebrow">Client care</span>
+
+                <h2>Shipping &amp; returns</h2>
+
+                <p style="margin-top:12px">
+                    Complimentary worldwide delivery over $250.
+                    Orders arrive in 3 to 5 working days.
+                    Unopened bottles may be returned within 30 days.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section id="faq" class="reveal">
+            <div class="wrap">
+
+                <span class="eyebrow">Questions</span>
+
+                <h2>Frequently asked</h2>
+
+                <br>
+
+                <dl class="faq">
+
+                    <dt>How long does delivery take?</dt>
+                    <dd>
+                        Orders arrive in 3 to 5 working days.
+                    </dd>
+
+                    <dt>What is an extrait de parfum?</dt>
+                    <dd>
+                        Our compositions use a 34% extrait
+                        concentration, twice the industry standard.
+                    </dd>
+
+                    <dt>How do I apply perfume?</dt>
+                    <dd>
+                        Apply to pulse points: wrists, neck and
+                        behind the ears. Do not rub.
+                    </dd>
+
+                </dl>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="wrap">
+
+            <div class="fgrid2">
+
+                <div>
+                    <div class="logo">ROSES</div>
+
+                    <span class="eyebrow" style="margin-top:8px">
+                        The art of scent
+                    </span>
+
+                    <p>
+                        Extraits de parfum composed in Grasse
+                        from the rarest natural materials.
+                    </p>
+
+                    <p>
+                        18 Rue des Fleurs, Grasse 06130, France
+                        <br>
+                        atelier@roses-parfum.com
+                        <br>
+                        Monday to Saturday, 10:00 – 19:00 CET
+                    </p>
+                </div>
+
+                <div>
+                    <h4>THE LETTER</h4>
+
+                    <p>
+                        Composition notes, launch invitations
+                        and private atelier events.
+                    </p>
+
+                    <br>
+
+                    <form id="news">
+                        <input
+                            type="email"
+                            placeholder="your@email.com"
+                            required
+                        >
+
+                        <button class="btn sm">Join</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <button id="adminbtn" class="footer-admin">Admin</button>
+
+            <p class="copy">
+                © 2026 ROSES MAISON DE PARFUM
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="top">↑</button>
+
+    <!-- Overlay -->
+    <div class="shade"></div>
+
+    <!-- Shopping Cart Drawer -->
+    <aside class="drawer" id="drawer">
+
+        <button
+            id="dx"
+            style="float:right;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer"
+        >
+            ×
+        </button>
+
+        <h3>Your cart</h3>
+
+        <br>
+
+        <div id="cbody"></div>
+
+    </aside>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="qm">
+        <div class="box">
+
+            <button class="x">×</button>
+
+            <div id="qbody"></div>
+
+        </div>
+    </div>
+
+    <!-- Account Modal -->
+    <div class="modal" id="am">
+        <div class="box" style="max-width:480px">
+
+            <button class="x">×</button>
+
+            <div class="tabs">
+                <a class="on" data-t="login">Login</a>
+                <a data-t="reg">Register</a>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login" novalidate>
+
+                <input
+                    id="le"
+                    type="email"
+                    placeholder="Email"
+                >
+
+                <input
+                    id="lp"
+                    type="password"
+                    placeholder="Password"
+                >
+
+                <div class="err" id="lerr"></div>
+
+                <button class="btn">Login</button>
+
+            </form>
+
+            <!-- Registration Form -->
+            <form
+                id="reg"
+                style="display:none"
+                novalidate
+            >
+
+                <input
+                    id="rn"
+                    placeholder="Full name"
+                >
+
+                <input
+                    id="re"
+                    type="email"
+                    placeholder="Email"
+                >
+
+                <input
+                    id="rp"
+                    type="password"
+                    placeholder="Password (6+ characters)"
+                >
+
+                <div class="err" id="rerr"></div>
+
+                <button class="btn">
+                    Create account
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Admin Modal -->
+    <div class="modal" id="admin-modal">
+        <div class="box admin-box">
+
+            <button class="x">×</button>
+
+            <div id="admin-login">
+                <span class="eyebrow">Restricted area</span>
+                <h2>Admin dashboard</h2>
+
+                <form id="admin-login-form" novalidate>
+                    <input id="admin-email" type="email" placeholder="Admin email">
+                    <input id="admin-password" type="password" placeholder="Password">
+                    <div class="err" id="admin-error"></div>
+                    <button class="btn">Sign in</button>
+                </form>
+            </div>
+
+            <div id="admin-dashboard" style="display:none">
+                <div class="admin-heading">
+                    <div>
+                        <span class="eyebrow">Administration</span>
+                        <h2>Customer overview</h2>
+                    </div>
+                    <button class="btn ghost sm" id="adminlogout">Log out</button>
+                </div>
+
+                <div class="admin-tabs">
+                    <button class="on" data-admin-tab="profiles">Registered profiles</button>
+                    <button data-admin-tab="feedback">Feedback</button>
+                </div>
+
+                <div id="admin-profiles" class="admin-panel"></div>
+                <div id="admin-feedback" class="admin-panel" style="display:none"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries and Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

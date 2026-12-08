@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Noir",
+    "family": "Woody",
+    "intensity": "Intense",
+    "price": 95,
+    "tag": "",
+    "color": "#2b2b2e",
+    "desc": "Smoke, leather and a rose in the dark.",
+    "notes": {
+      "top": "Black currant, saffron",
+      "heart": "Damask rose, leather",
+      "base": "Vetiver, smoked guaiac"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Oud Royale",
+    "family": "Oud & Amber",
+    "intensity": "Intense",
+    "price": 165,
+    "tag": "House Signature",
+    "color": "#5a2210",
+    "desc": "Laotian oud, amber and saffron, the rarest thing we make.",
+    "notes": {
+      "top": "Saffron, bergamot",
+      "heart": "Rose, amber",
+      "base": "Laotian oud, vanilla"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Velvet Rose",
+    "family": "Floral",
+    "intensity": "Soft",
+    "price": 85,
+    "tag": "",
+    "color": "#8a3b4a",
+    "desc": "A rose garden at midnight, in velvet.",
+    "notes": {
+      "top": "Peony, pink pepper",
+      "heart": "Damask rose, orris butter",
+      "base": "White musk, cedar"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Golden Elixir",
+    "family": "Gourmand",
+    "intensity": "Moderate",
+    "price": 110,
+    "tag": "New",
+    "color": "#b8862b",
+    "desc": "Vanilla, tonka and honeyed benzoin, warm and enveloping.",
+    "notes": {
+      "top": "Mandarin, cardamom",
+      "heart": "Honey, jasmine",
+      "base": "Vanilla, tonka, benzoin"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Ocean Mist",
+    "family": "Fresh",
+    "intensity": "Light",
+    "price": 90,
+    "tag": "",
+    "color": "#4a6f78",
+    "desc": "Sea salt, bergamot and driftwood, cold light and clarity.",
+    "notes": {
+      "top": "Bergamot, sea salt",
+      "heart": "Marine accord, jasmine",
+      "base": "Driftwood, white musk"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Midnight Bloom",
+    "family": "Floral",
+    "intensity": "Moderate",
+    "price": 120,
+    "tag": "Limited",
+    "color": "#3d2a55",
+    "desc": "Tuberose done with restraint.",
+    "notes": {
+      "top": "Black currant",
+      "heart": "Tuberose, jasmine sambac",
+      "base": "Musk, patchouli"
+    }
+  }
+]
